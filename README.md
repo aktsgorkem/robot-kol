@@ -67,7 +67,7 @@ python arm_control.py COM5 pick-place       # run the task
   solve with the law of cosines. The full derivation is in [docs/kinematics-explained.md](docs/kinematics-explained.md).
 - **Two answers for one point.** Most points can be reached with the elbow up or down. The code always picks
   elbow up so the arm doesn't sweep through the table.
-- **Making the joints arrive together.** If every servo moves at the same speed, the small joints would finish early
+- **Making the joints arrive together.** If every servo moved at the same speed, the small joints would finish early
   and the path would look jerky. The move time comes from the joint that has the furthest to go,
   and the others are scaled to match.
 
