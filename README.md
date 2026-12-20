@@ -87,7 +87,3 @@ need adjusting on real hardware.
 
 Straight-line moves for every `go` command instead of only in the square task, a small GUI with sliders, and
 trying a camera to find objects on the table.
-
----
-*This is a study project. I wrote it together with Claude, an AI assistant, and I'm using it to learn how
-each part works.*

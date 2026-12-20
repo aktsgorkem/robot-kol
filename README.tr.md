@@ -86,7 +86,3 @@ yönlerinin ayarlanması gerekecek.
 
 Sadece kare görevinde değil her `go` komutunda düz çizgide hareket, kaydırıcılı küçük bir arayüz ve masadaki
 cisimleri bulmak için bir kamera denemek.
-
----
-*Bu bir öğrenme projesi. Claude adlı yapay zekâ asistanıyla birlikte yazdım ve her parçanın nasıl çalıştığını
-öğrenmek için kullanıyorum.*
